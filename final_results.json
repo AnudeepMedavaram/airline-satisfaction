@@ -1,0 +1,20 @@
+{
+  "baseline_accuracy": 0.87091931013243,
+  "baseline_f1": 0.8499306270420266,
+  "baseline_auc": 0.9252824171232656,
+  "tuned_accuracy": 0.9648521712349861,
+  "tuned_f1": 0.9593843142488545,
+  "tuned_auc": 0.9954381928226315,
+  "best_params": {
+    "max_depth": 10,
+    "learning_rate": 0.014321022795652885,
+    "n_estimators": 581,
+    "subsample": 0.845286690763032,
+    "colsample_bytree": 0.8998052610347608,
+    "min_child_weight": 2,
+    "gamma": 0.19245579880169847
+  },
+  "improvement_accuracy": 9.393286110255616,
+  "improvement_f1": 0.10945368720682791,
+  "improvement_auc": 0.07015577569936582
+}
